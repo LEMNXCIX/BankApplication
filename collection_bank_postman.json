@@ -1,0 +1,919 @@
+{
+  "info": {
+    "_postman_id": "cab04714-4109-4c77-9d61-8c397fa44383",
+    "name": "BankAplication",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20632461"
+  },
+  "item": [
+    {
+      "name": "Account",
+      "item": [
+        {
+          "name": "Cuentas",
+          "item": [
+            {
+              "name": "Obtener Cuentas",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/accounts",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "accounts"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Obtener Cuenta",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/accounts/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "accounts",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Crear Cuenta",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"number\": \"142536\",\n    \"type\": \"Ahorros\",\n    \"initialAmount\": \"10\",\n    \"clientId\": \"1\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/accounts/",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "accounts",
+                    ""
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Actualizar Cuenta",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n\t\"number\": \"142536\",\n\t\"type\": \"Ahorros\",\n\t\"initialAmount\": 11,\n\t\"clientId\": 1,\n\t\"active\": false\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/accounts/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "accounts",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Activar Cuenta",
+              "request": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n\t\"id\": 1,\n\t\"number\": \"142536\",\n\t\"type\": \"Ahorros\",\n\t\"initialAmount\": 15,\n\t\"clientId\": 1,\n\t\"active\": true\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/accounts/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "accounts",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Eliminar Cuenta",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/accounts/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "accounts",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Transacciones",
+          "item": [
+            {
+              "name": "Obtener Transacciones",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/transactions",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "transactions"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Obtener Transaccion",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/transactions/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "transactions",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Crear Transaccion",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"type\":\"DEBITO\",\n    \"amount\": -2,\n    \"accountId\": 1\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/transactions",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "transactions"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Actualizar Transaccion",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"type\":\"DEBITO\",\n    \"amount\": -3,\n    \"accountId\": 2\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/transactions/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "transactions",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Actualizar Transaccion",
+              "request": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n    \"type\":\"DEBITOs\",\n    \"amount\": -3,\n    \"accountId\": 2\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/transactions/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "transactions",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Eliminar Transaccion",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/transactions/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "transactions",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Generar Reporte",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/transactions/clients/1/report?dateTransactionStart=2026-01-01&dateTransactionEnd=2026-12-31",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "transactions",
+                    "clients",
+                    "1",
+                    "report"
+                  ],
+                  "query": [
+                    {
+                      "key": "dateTransactionStart",
+                      "value": "2026-01-01"
+                    },
+                    {
+                      "key": "dateTransactionEnd",
+                      "value": "2026-12-31"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Client",
+      "item": [
+        {
+          "name": "Clientes",
+          "item": [
+            {
+              "name": "Obtener Clientes",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/clients",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "clients"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Obtener Cliente",
+              "request": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/clients/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "clients",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Crear Cliente",
+              "request": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n\t\"id\": 1,\n\t\"dni\": \"1234567890\",\n\t\"name\": \"Homero\",\n\t\"password\": \"MRX\",\n\t\"gender\": \"Male\",\n\t\"age\": 30,\n\t\"address\": \"Avenida Siempre viva\",\n\t\"phone\": \"dsd\",\n\t\"active\": true\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/clients",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "clients"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Actualizar Cliente",
+              "request": {
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n\t\"id\": 1,\n\t\"dni\": \"Dni\",\n\t\"name\": \"Homero\",\n\t\"password\": \"MRXa\",\n\t\"gender\": \"Male\",\n\t\"age\": 1,\n\t\"address\": \"Avenida Siempre viva\",\n\t\"phone\": \"dsd\",\n\t\"active\": true\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/clients/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "clients",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Aprobar Cliente",
+              "request": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n\t\"id\": 1,\n\t\"dni\": \"Dni\",\n\t\"name\": \"Homero\",\n\t\"password\": \"MRX\",\n\t\"gender\": \"Male\",\n\t\"age\": 1,\n\t\"address\": \"Avenida Siempre viva\",\n\t\"phone\": \"dsd\",\n\t\"active\": false\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/clients/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "clients",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "Eliminar Cliente",
+              "request": {
+                "method": "DELETE",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  },
+                  {
+                    "key": "Accept-Encoding",
+                    "value": "gzip, deflate, br"
+                  },
+                  {
+                    "key": "Connection",
+                    "value": "keep-alive"
+                  },
+                  {
+                    "key": "User-Agent",
+                    "value": "EchoapiRuntime/1.1.0"
+                  }
+                ],
+                "url": {
+                  "raw": "https://ide-p-aps1.hackerearth.com/live-af1c53a305f3426b8798024bdc5e0c61/api/clients/1",
+                  "protocol": "https",
+                  "host": [
+                    "ide-p-aps1",
+                    "hackerearth",
+                    "com"
+                  ],
+                  "path": [
+                    "live-af1c53a305f3426b8798024bdc5e0c61",
+                    "api",
+                    "clients",
+                    "1"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
